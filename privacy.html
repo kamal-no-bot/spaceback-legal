@@ -8,6 +8,7 @@
 <ul>
 <li>that the app was opened, and which of its main screens was used (Home, Swipe, Bin or More);</li>
 <li>that a piece of work ended, such as a month swiped through, a delete or a video made smaller, with a rough size such as "11 to 100 items" or "1 to 10 GB", never an exact figure;</li>
+<li>whether a Vault was set up, with a PIN or with a pattern, and when it is locked again how much was put in, looked at, moved out or deleted and roughly how much it holds, in the same rough sizes. Never what is in it, and nothing while it is locked;</li>
 <li>which parts of the Pass page were used, whether a purchase went through, and which plan is in force;</li>
 <li>whether access to photos, contacts or calendars was allowed, and whether something in the app failed;</li>
 <li>the app version and iOS version, the device model and screen size, the language, region and time zone, and display and accessibility settings such as dark mode or bold text.</li>
@@ -16,18 +17,24 @@
 <p><strong>You can turn the counts off at any time</strong> in the app: More, then Share anonymous usage. From then on nothing is sent.</p>
 <h2>Your photos and videos</h2>
 <p>Disky reads your photo library to find identical and similar photos, old screenshots, large videos, blurry shots and the video halves of Live Photos. Everything it works out about a picture is worked out on your phone and stays there.</p>
-<p>It never uploads a photograph or a video anywhere, and it never opens one that lives only in iCloud: a picture that is not already downloaded to your phone is counted as unread rather than fetched.</p>
+<p>It never uploads a photograph or a video anywhere. A scan never opens one that lives only in iCloud: a picture that is not already downloaded to your phone is counted as unread rather than fetched. There is one exception, and you start it yourself: when you put such a picture in the Vault, iOS downloads its original from your iCloud so that the copy is complete.</p>
 <p>Nothing is deleted by the app itself. Every clear is handed to iOS, which raises its own confirmation, and nothing moves unless you confirm it there. What goes moves to Recently Deleted, where you can put it back.</p>
+<h2>The Vault</h2>
+<p>The Vault is part of the Pass, from version 1.5. If you set it up, the photos and videos you put in it are copied into the app's own storage on your phone and encrypted there. They open with your PIN or your pattern, or with the 12 words Disky shows you when you set it up. The keys are made on your phone. Disky keeps no copy of the 12 words, and nobody else can open the Vault, the developer included. If you lose the PIN or the pattern and also the 12 words, what is in the Vault cannot be brought back.</p>
+<p>The original stays in your photo library until its copy has been checked. It then waits in the Bin, and it leaves your library only when you tap Delete and confirm it to iOS. With iCloud Photos on, that also removes it from iCloud and from your other devices. From then on the Vault holds the only copy.</p>
+<p>The encrypted files are part of your own iPhone backup, in iCloud or on your computer, so that a new phone can have them. They open there only with the 12 words. You can keep them out of the backup with a switch in the Vault's menu. Nothing from the Vault is sent to the developer or to anyone else.</p>
+<p>You can move everything back to your photo library or erase the Vault at any time in its menu, and you can share a picture from it yourself. Deleting the app deletes the Vault.</p>
 <h2>Your contacts</h2>
 <p>Contacts are read only if you open the People screen and allow it, and they are never needed to use the rest of the app. Before any merge, the app writes a vCard backup of the contacts involved into the Files app on your device, so you can undo a merge yourself. No contact, name, number or address leaves the phone.</p>
 <h2>Your calendars</h2>
 <p>Calendars are read only if you open the Dates screen and allow it. The app removes duplicate events when you ask it to. It never adds or edits an event, and it does not delete a calendar you subscribed to: it names the ones that look like spam and leaves them for you to remove.</p>
 <h2>What stays on your device</h2>
 <ul>
-<li>The measurements from a scan, kept so a second scan is quick. You can delete them at any time from the Drawer.</li>
+<li>The measurements from a scan, kept so a second scan is quick. You can delete them at any time: More, then Delete what the scan remembers.</li>
 <li>Your receipts: what was cleared, when, and how much room came back.</li>
 <li>The vCard backups written before a contact merge, in Files.</li>
 <li>Your settings, such as which paper the app prints on and whether the monthly note is on.</li>
+<li>The Vault, if you set one up, encrypted as described above.</li>
 <li>Whether you hold the Pass, and whether the usage counts are on.</li>
 </ul>
 <p>All of it is in the app's own container on your device. The developer cannot see any of it.</p>
@@ -38,4 +45,4 @@
 <h2>Children</h2>
 <p>Disky does not knowingly collect personal information from anyone, of any age, and the usage counts cannot identify a child. There is no account to create, no profile, no messaging, no advertising and no link out of the app to anywhere a child could be taken.</p>
 <h2>Changes</h2>
-<p>Until December 2026 this page said that Disky collects nothing. That changed with the first version after 1.4.1, which began sending the anonymous usage counts described above and says so in its release notes. If this policy changes again, the change will appear here and in the release notes.</p><p class="updated">Disky is made by an independent developer. Last updated December 2026. Questions: <a href="mailto:support@madebykamal.app">support@madebykamal.app</a></p></div></body></html>
+<p>Until December 2026 this page said that Disky collects nothing. That changed with version 1.5, the first one after 1.4.1, which began sending the anonymous usage counts described above and says so in its release notes. The same version added the Vault. If this policy changes again, the change will appear here and in the release notes.</p><p class="updated">Disky is made by an independent developer. Last updated December 2026. Questions: <a href="mailto:support@madebykamal.app">support@madebykamal.app</a></p></div></body></html>
